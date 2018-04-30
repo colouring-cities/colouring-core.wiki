@@ -2,4 +2,4 @@
 
 ## Resources
 
-- Technical design document
+- [Technical design document](https://github.com/tomalrussell/colouring-london/wiki/Technical-design-document)
