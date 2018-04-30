@@ -8,7 +8,7 @@ The four main user stories are as follows:
 
 In outline, the system will be built around a database of building geometries and building attributes.
 
-[[https://github.com/tomalrussell/colouring-london/blob/master/docs/images/colouring_london-high-level-architecture.png|Architecture]]
+[[[https://github.com/tomalrussell/colouring-london/blob/master/docs/images/colouring_london-high-level-architecture.png|Architecture]]](https://raw.githubusercontent.com/tomalrussell/colouring-london/master/docs/images/colouring_london-high-level-architecture.png)
 
 ## A note on data
 
