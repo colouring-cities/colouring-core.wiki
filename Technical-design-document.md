@@ -1,12 +1,24 @@
 # Core functionality 
 
+Colouring London is a web application with a database of building geometries and other attributes.
+
 The four main user stories are as follows:
 1. View coloured-in maps of building attribute data
 1. Download crowdsourced building attribute data under an open licence
 1. Locate and select a building for editing/adding data 
 1. Update a building's data
 
-In outline, the system will be built around a database of building geometries and building attributes.
+The three main elements of the application are the database, server application and frontend:
+- Postgres database, with extensions: 
+  - PostGIS for geographical data
+  - pg_trgm for text search and indexing
+  - pgcrypto for hashing
+- NodeJS server-side app
+  - Express provides a minimal web framework
+  - Mapnik renders the map tiles to images
+  - Razzle helps render the frontend on the server side
+- React frontend
+  - Leaflet provides the interactive maps
 
 [[[https://github.com/tomalrussell/colouring-london/blob/master/docs/images/colouring_london-high-level-architecture.png|Architecture]]](https://raw.githubusercontent.com/tomalrussell/colouring-london/master/docs/images/colouring_london-high-level-architecture.png)
 
