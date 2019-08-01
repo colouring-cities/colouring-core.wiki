@@ -141,7 +141,8 @@ Required to know first visit or dismissed
 ## Moderation mechanism for free text 
 
 **What it does?**
-For the few free text options we have (mainly design team and building name). We need moderation mechanism so that when text entered it is passed for moderation before being visible, once moderated it is accepted and locked. Moderation maybe partially automated (checking against known list) or manual.  
+For the few free text options we have (mainly design team and building name). We need moderation mechanism so that when text entered it is passed for moderation before being visible, once moderated it is accepted and locked. This links to drop down and auto complete, if a new source is added and accepted that should then be available as autocomplete/drop down in available fields.
+
 
 ## Linked fields filter - TRR - not key 
 
