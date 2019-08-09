@@ -56,7 +56,7 @@ Takes category/selected fields and then applies them to multiple footprints.
 See Github #282 and #283
 
 
-## Pick from drop down / autocomplete
+## Pick from drop down / autocomplete [#365](https://github.com/tomalrussell/colouring-london/issues/365)
 ### What it does?
 Prevents issues with free text and malicious entry, links to moderation mechanism and linked
 fields mechanism. Broadly as existing drop downs but with autocomplete when more than x input
@@ -89,6 +89,9 @@ appear based. How does that interact with map style shown.
       just changing tint. Categorical categories (age and community) more complex than location
       / like me example.
 
+### Issues references
+
+https://github.com/tomalrussell/colouring-london/issues/300
 
 ## Feature tour / overlay introduction
 ### What it does?
