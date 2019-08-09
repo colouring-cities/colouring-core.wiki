@@ -49,13 +49,6 @@ Questions;
 - limiting map zoom in edit to min zoom ~15
 
 
-## Multiple fill tool #282
-### What it does?
-Takes category/selected fields and then applies them to multiple footprints.
-### How it works
-See Github #282 and #283
-
-
 ## Pick from drop down / autocomplete [#365](https://github.com/tomalrussell/colouring-london/issues/365)
 ### What it does?
 Prevents issues with free text and malicious entry, links to moderation mechanism and linked
@@ -228,3 +221,13 @@ Elastic search box, see superset table example. Enter multiple items, these get 
 sql search (danger of injection attack, use autocomplete to validate and reject text?) 
 ### What else needs to be done
 Big item
+
+----
+
+# Completed
+
+## Multiple fill tool #282
+### What it does?
+Takes category/selected fields and then applies them to multiple footprints.
+### How it works
+See Github #282 and #283
