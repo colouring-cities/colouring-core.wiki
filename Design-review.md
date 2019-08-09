@@ -17,7 +17,7 @@ Format:
 
 # Key for launch
 
-## User journey
+## User journey [#347](https://github.com/tomalrussell/colouring-london/issues/347)
 ### What it does?
 Streamlines the user experience by reducing step from viewing to editing. On load all
 categories are collapsed. On opening category the fields which have map colours/styles attached
@@ -30,7 +30,7 @@ On initial load a building is preselected (UCL Senate house?). This displays the
 page (graphics to be refined). Never without a selected building.
 
 
-## Colour all/any
+## Colour all/any [#367](https://github.com/tomalrussell/colouring-london/issues/367)
 ### What it does?
 For selected fields entered on the website a colour map is provided which updates when you
 enter/change data. Where we don't colour all we send an acknowledgment to thank user and let
@@ -66,13 +66,13 @@ Collate lists of names, integrate with moderation mechanism (post oct?)
 ### Db work
 
 
-## Declarative flow
+## Declarative flow [#368](https://github.com/tomalrussell/colouring-london/issues/368)
 ### What it does?
 If you enter one field, related fields are enabled and become visible and act as prompt to
 complete the category.
 ### Example
 Planning category; Only show 3 main fields for category, if you enter one of these others
-appear based. How does that interact with map style shown.  
+appear based on that selection. 
 ### How it works
 1. Click on field
 2. Map style changes as colour any/all
@@ -86,7 +86,7 @@ appear based. How does that interact with map style shown.
 
 https://github.com/tomalrussell/colouring-london/issues/300
 
-## Feature tour / overlay introduction
+## Feature tour / overlay introduction [#336](https://github.com/tomalrussell/colouring-london/issues/336)
 ### What it does?
 On first sign in overlay feature tour, many open packages for this. Also offer video/GIF guide
 as some people prefer that and easy to share on social media etc.  
