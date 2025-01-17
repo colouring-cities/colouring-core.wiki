@@ -1,4 +1,4 @@
-[Colouring Cities](http://www.colouringcities.org/) is a crowd-sourcing web project, collecting data on the buildings in our cities. This is the core platform used by all projects within the [Colouring Cities Research Programme (CCRP)](https://colouringcities.org/).
+[Colouring Cities](http://www.colouringcities.org/) is a research-led open data initiative providing access to standardised microspatial data on buildings at national scale. This is the core platform used by all countries involved in the [Colouring Cities Research Programme (CCRP)](https://colouringcities.org/). 
 
 ## Useful Links
 - [Colouring Cities Core Platform](https://github.com/colouring-cities/colouring-core) **(You are here)** - Common code platform used by all Colouring Cities projects.
